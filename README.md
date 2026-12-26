@@ -73,7 +73,7 @@ The skill loads by itself when a Bayesian question comes up.
 | [`references/examples.md`](references/examples.md) | About 40 small examples with their numbers and what each one teaches |
 | [`references/confusions.md`](references/confusions.md) | 72 common misunderstandings with a short fix for each |
 
-The agent reads `SKILL.md` when the skill triggers and opens a reference file only when the topic needs it.
+The agent reads `SKILL.md` when the skill triggers and opens a reference file only when the topic needs it. `dist/` holds the same files packaged as one `.skill` archive for upload.
 
 The playbook follows the order of a first graduate course: foundations, one-parameter models, several parameters, large-sample results and the link to classical statistics, hierarchical models, model checking and comparison, data collection and decisions, computation (Gibbs, Metropolis, HMC, EM, variational methods), then regression, generalised linear models, Gaussian processes, mixtures and Dirichlet processes.
 
@@ -123,7 +123,7 @@ git clone https://github.com/amirfarahmand0/explain-bayesian-statistics.git ~/.c
 
 ### Claude apps
 
-Download `explain-bayesian-statistics.skill` from the [latest release](https://github.com/amirfarahmand0/explain-bayesian-statistics/releases/latest) and upload it where you manage skills in Claude's settings.
+Download [`explain-bayesian-statistics.skill`](https://github.com/amirfarahmand0/explain-bayesian-statistics/raw/main/dist/explain-bayesian-statistics.skill) and upload it where you manage skills in Claude's settings.
 
 ### Other agents
 
